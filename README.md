@@ -42,4 +42,6 @@ depvis — Dependency Visualizer (minimal prototype)
 - Инструмент не использует pip или сторонние библиотеки для получения зависимостей.
 
 Пример работы программы на библиотеке click (построенный граф):
-<img width="564" height="618" alt="image" src="https://github.com/user-attachments/assets/39e96806-001f-44b1-aa11-840317edec7b" />
+<img width="1146" height="283" alt="Снимок экрана 2025-11-29 в 09 28 00" src="https://github.com/user-attachments/assets/f4d8f429-9174-40c2-92e9-0fa06f8a09d9" />
+<img width="1146" height="373" alt="Снимок экрана 2025-11-29 в 09 28 14" src="https://github.com/user-attachments/assets/1edede97-ca8d-4bec-9979-2d4eb95d247a" />
+
